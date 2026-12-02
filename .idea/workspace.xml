@@ -5,29 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2c56c8ad-c91d-483b-80ca-572573839c52" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/AutomationProjectPOM.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/applieddrives.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/attendeddrives.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/coursematerials.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/displayattendance.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/editcontactdetails.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/editeducationdetails.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/gohome.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/inertviewschedules.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/mockinterview.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/newplacementdriveapply.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/profilesettings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/referafriend.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/scheduledrives.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/self_introduction.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/skillgunmain.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pages/uploadresume.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_skillgun.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/editcontactdetails.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/editcontactdetails.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/test_skillgun.py" beforeDir="false" afterPath="$PROJECT_DIR$/test/test_skillgun.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,16 +33,16 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python tests.Python tests in test_skillgun.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python.editcontactdetails.executor&quot;: &quot;Run&quot;,
-    &quot;Python.newplacementdriveapply.executor&quot;: &quot;Run&quot;,
-    &quot;Python.test_skillgun.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python tests.Python tests in test_skillgun.py.executor": "Run",
+    "Python.editcontactdetails.executor": "Run",
+    "Python.newplacementdriveapply.executor": "Run",
+    "Python.test_skillgun.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

@@ -62,14 +62,21 @@ def test_edit_contact():
     c=EditContactDetails(driver)
     c.edit_contact()
     time.sleep(5)
+    c.click_whatsno()
+    time.sleep(2)
+    c.click_save()
+    time.sleep(2)
+    c.click_text1()
+    time.sleep(2)
     assert 'EditContactDetails' in driver.current_url
+    driver.back()
     driver.back()
 def test_updateres():
     u=UpdateResume(driver)
     u.click_updateres1()
     time.sleep(4)
     u.click_browse1()
-    time.sleep(6)
+    time.sleep(10)
     u.click_upload1()
     time.sleep(7)
     assert 'UploadResume' in driver.current_url
